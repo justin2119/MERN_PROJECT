@@ -1,4 +1,4 @@
-import mongoose from "mongoose"
+import mongoose from "mongoose";
 // importation de la collection depuis le models
 import Blog from "../models/BlogsModel.js"
 // ajout d'un blogs
@@ -39,6 +39,6 @@ export const DeleteBlogs= async(req,res)=>{
     if (!blog) {
         res.status(400).json("Ceux Blogs n'existe pas merci !!")
     }
-    await blog.remove()
-    res.json({message: " Blogs supprimer avec success"})
+    const updateblogs= await Blog.findByIdAndRemove(blog)
+    res.json({message: " Blogs modifier avec success"})
 }

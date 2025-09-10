@@ -3,11 +3,11 @@ import { AddBlogs, DeleteBlogs, GetBlogs, UpdateBlogs } from "../Controllers/Blo
 const routes = express.Router();
 // routes d'ajout de blogs
 
-routes.post("/", AddBlogs);
+routes.post("/addblog", AddBlogs);
 
 // routes de recuperation des blogs
 
-routes.get("/blogitems", GetBlogs);
+routes.get("/", GetBlogs);
 
 // route de la modification des donnee
 
